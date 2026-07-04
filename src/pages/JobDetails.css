@@ -1,0 +1,136 @@
+.job-details-page {
+  padding-bottom: 80px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.back-link:hover {
+  color: var(--accent-cyan);
+}
+
+.job-header {
+  padding: 40px;
+  margin-bottom: 30px;
+}
+
+.header-top {
+  margin-bottom: 30px;
+}
+
+.company-info {
+  gap: 24px;
+}
+
+.company-logo-lg {
+  width: 80px;
+  height: 80px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-lg);
+  color: var(--accent-cyan);
+}
+
+.job-title-large {
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.job-company-large {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+}
+
+.btn-success {
+  background: rgba(46, 213, 115, 0.15);
+  color: #2ed573;
+  padding: 12px 30px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  border: 1px solid rgba(46, 213, 115, 0.3);
+  cursor: default;
+}
+
+.job-meta-row {
+  display: flex;
+  gap: 32px;
+  border-top: 1px solid var(--border-color);
+  padding-top: 24px;
+}
+
+.job-meta-row .meta-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.job-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.content-section {
+  padding: 40px;
+}
+
+.content-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: var(--accent-cyan);
+}
+
+.content-section p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.requirements-list {
+  list-style-position: inside;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.requirements-list li {
+  margin-bottom: 12px;
+}
+
+@media (max-width: 768px) {
+  .header-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+  
+  .action-area {
+    width: 100%;
+  }
+  
+  .action-area button {
+    width: 100%;
+  }
+  
+  .job-meta-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .job-header, .content-section {
+    padding: 24px;
+  }
+  
+  .job-title-large {
+    font-size: 1.75rem;
+  }
+}
